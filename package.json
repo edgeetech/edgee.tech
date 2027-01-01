@@ -17,14 +17,14 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@fontsource-variable/geist": "^5.3.0",
-    "@fontsource-variable/geist-mono": "^5.3.0",
-    "@fontsource/instrument-serif": "^5.3.0",
-    "@playwright/test": "^1.64.1",
-    "eslint": "^10.12.0",
-    "globals": "^17.13.0",
+    "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource-variable/geist-mono": "^6.0.1",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "@playwright/test": "^1.66.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "htmlhint": "^1.9.2",
-    "vite": "^8.3.4"
+    "vite": "^8.4.6"
   },
   "overrides": {
     "glob": "^14.0.3",
